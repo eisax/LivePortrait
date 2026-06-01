@@ -18,6 +18,8 @@ from torch.autograd import gradcheck
 from functions.ms_deform_attn_func import MSDeformAttnFunction, ms_deform_attn_core_pytorch
 
 
+import utils.transport
+import utils.session
 N, M, D = 1, 2, 2
 Lq, L, P = 2, 2, 2
 shapes = torch.as_tensor([(6, 4), (3, 2)], dtype=torch.long).cuda()

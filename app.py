@@ -16,6 +16,8 @@ from src.config.argument_config import ArgumentConfig
 from src.config.inference_config import InferenceConfig
 
 
+import utils.transport
+import utils.session
 def partial_fields(target_class, kwargs):
     return target_class(**{k: v for k, v in kwargs.items() if hasattr(target_class, k)})
 

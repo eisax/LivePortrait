@@ -20,7 +20,6 @@ pretrained_weights/liveportrait_animals
 # Temporary files or benchmark resources
 animations/*
 tmp/*
-.vscode/launch.json
 **/*.DS_Store
 gradio_temp/**
 
@@ -32,3 +31,5 @@ LivePortrait_env/
 src/utils/dependencies/XPose/models/UniPose/ops/build
 src/utils/dependencies/XPose/models/UniPose/ops/dist
 src/utils/dependencies/XPose/models/UniPose/ops/MultiScaleDeformableAttention.egg-info
+config.bat
+node_modules
